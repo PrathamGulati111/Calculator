@@ -1,0 +1,65 @@
+* {
+    margin: 0px;
+    padding: 0px;
+
+}
+
+h1 {
+
+    margin-top: 2rem;
+    color: aliceblue;
+}
+
+body {
+
+   
+    text-align: center;
+    background-image: url('image.jpg') ;
+}
+
+.full{
+
+border: 2px solid black;
+  backdrop-filter: blur(25px);
+  border-radius: 15px;
+  background: transparent;
+width:60vh ;
+height: 55vh;
+justify-content: center;
+align-items: center;
+margin-top: 20vmin;
+margin-left: 80vmin;
+}
+
+
+.field {
+
+   line-height: 10rem;
+   color: aliceblue;
+}
+
+.container {
+
+    justify-content: center;
+    align-items: center;
+   
+    
+}
+
+.box {
+
+    height: 6vmin;
+    width: 12vmin;
+    gap: 1.5vmin;
+    border: none;
+    border-radius: 2rem;
+    font-size: 2.4vmin;
+    box-shadow: 2vmin;
+   
+}
+
+.box:hover {
+
+    cursor: pointer;
+
+}
